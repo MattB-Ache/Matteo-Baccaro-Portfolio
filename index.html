@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mediaqueries.css">
+</head>
+<body>
+    <nav id="desktop-nav">
+     <div class="logo">Matteo Baccaro</div>
+     <div>
+        <ul class="nav-links">
+          
+           <li><a href="#experience">Experience</a></li> 
+           <li><a href="#projects">Projects</a></li> 
+           <li><a href="#contact">Contact</a></li>
+        </ul>
+     </div>
+    </nav>
+    <hr class="linea">
+    <nav id="hamburger-nav">
+        <div class="logo">Matteo Baccaro</div>
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="toggleMenu()">
+              <span></span>  
+              <span></span>  
+              <span></span>  
+            </div>
+            <div class="menu-links">
+             <li><a href="#about" onclick="toggleMenu()">About</a></li> 
+             <li><a href="#experience" onclick="toggleMenu()">Experience</a></li> 
+             <li><a href="#projects" onclick="toggleMenu()">Project</a></li> 
+             <li><a href="#contact" onclick="toggleMenu()">Contact</a></li
+            </div>
+        </div>
+    </nav>
+    <section id="profile">
+        <div class="section__pic-container">
+            <img src="./Assets/pic.jpg" alt="Baccaro Matteo profile picture" class="matteo-profile-pic"/>
+        </div>
+        <div class="section__text">
+            <p class="section__text__p1">Hello, i'm</p>
+            <h1 class="title">Baccaro Matteo</h1>
+            <p class="section__text__p2">UI/UX -Frontend Developer</p>
+            <p class="section__text__p2">What can i do for you?</p>
+             <p class="section__text__p2">From creating high details mockup to a fully functional website , ive got you covered!</p>
+            <div class="btn-container">
+                <button class="btn btn-color-2" onclick="window.open('./Assets/CV.pdf')">Dowload CV</button>
+                <button class="btn btn-color-1" onclick="location.href='./#contact'">Contact Info</button>
+            </div>
+            <div id="socials-container">
+                <img src="./Assets/linkedin.png" alt="My Linkedin Profile" 
+                class="icon" onclick="location.href='https://www.linkedin.com/in/matteo-baccaro-866571b4/'"/> 
+                <img src="./Assets/github.png" alt="My Github Profile" 
+                class="icon" onclick="location.href='https://github.com/MattB-Ache/'"/> 
+            </div>
+        </div>
+    </section>
+   
+    <section id="experience">
+        <p class="section__text__p1">Explore My</p>
+        <h1 class="title">Skills</h1>
+        <div class="experience-details-container">
+            <div class="about-containers">
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Frontend Development</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./Assets/checkmark.png" 
+                            alt="experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>React</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./Assets/checkmark.png" 
+                            alt="experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>Node.js</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./Assets/checkmark.png" 
+                            alt="experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>HTML</h3>
+                                <p>Advanced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./Assets/checkmark.png" 
+                            alt="experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>Git</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./Assets/checkmark.png" 
+                            alt="experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>CSS</h3>
+                                <p>Advanced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./Assets/checkmark.png" 
+                            alt="experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>JavaScript</h3>
+                                <p>Advanced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./Assets/checkmark.png" 
+                            alt="experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>Figma</h3>
+                                <p>Advanced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./Assets/checkmark.png" 
+                            alt="experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>TypeScript</h3>
+                                <p>Basic</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+        </div>
+         <div class="arrow-container">
+          <img src="./Assets/arrow.png" alt="arrow icon" class="icon-arrow" onclick="location.href='./#projects'"/>
+        </div>
+    </section>
+    
+   
+
+    <section id="projects">
+        <p class="section__text__p1">Have a look at my</p>
+        <h1 class="title">Projects</h1>
+<div>
+        <div class="TCR_React">
+            <div class="article-container">
+                    <img src="./Assets/TC mockup.png" alt="project 4" class="project-img"/>
+            </div>
+            <h2 class="experience-sub-title project-title">From a High detail prototype to a fully functionalwebsite !</h2>
+            <div class="article-container">
+                    <img src="./Assets/TCC_Portfolio.png" alt="project 4" class="project-img"/>
+            </div>
+                <h2 class="experience-sub-title project-title">For the board-game "Trench Crusade", ive been building a small compendium  with all the playable factions and their units, to give players the opportunity to read rules without opening the entire rulebbok. Each section is divided in factions and you can easily navigate it!</h2>
+                <div class="btn-container">
+                    <div class="competenze">
+                        <p>React</p>
+                        <p>Node</p>
+                        <p>Javascript</p>
+                        <p>HTML</p>
+                        <p>CSS</p>
+                        <p></p>
+                    </div>
+        </div>
+<button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/MattB-Ache/M_TrenchCrusade_Compendium'">
+                        Github
+</button>
+<button class="btn btn-color-2 project-btn" onclick="location.href='https://mattb-ache.github.io/M_TrenchCrusade_Compendium/'">
+                        Live Demo
+</button>
+        
+        
+</div>
+        <br>
+        <br>
+         <div class="experience-details-container">
+           <div class="about-containers"> 
+            <div class="details-container color-container">
+                <div class="article-container">
+                    <img src="./Assets/carrental.png" alt="project 1" class="project-img"/>
+                </div>
+                <h2 class="experience-sub-title project-title">Car Rental Project</h2>
+                <div class="btn-container">
+                    <div class="competenze">
+                        <p>HTML</p>
+                        <p>CSS</p>
+                        <p>Javascript</p>
+                    </div>
+                
+                    
+                </div>
+                <div class="container-description">
+                    <p>I developed a modern and user-friendly website for a car rental company, designed to provide a smooth and intuitive browsing experience. The project features a clear presentation of services, an optimized quote request system, and a fully responsive layout to ensure optimal performance across all devices. The goal was to enhance the company’s brand and make customer interaction simple and efficient.  </p>
+                </div>
+                    <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/MattB-Ache/PersonalProject-CarRentalWebsite'">
+                        Github
+                    </button>
+                    <button class="btn btn-color-2 project-btn" onclick="location.href='https://mattb-ache.github.io/PersonalProject-CarRentalWebsite/index.html'">
+                        Live Demo
+                    </button>
+            </div>
+             <div class="details-container color-container">
+                <div class="article-container">
+                    <img src="./Assets/DrumKit.png" alt="project 1" class="project-img"/>
+                </div>
+                <h2 class="experience-sub-title project-title">Online Drum Kit Project</h2>
+                <div class="btn-container">
+                    <div class="competenze">
+                        <p>HTML</p>
+                        <p>CSS</p>
+                        <p>Javascript</p>
+                    </div>
+                    
+                </div>
+                <div class="container-description2">
+                    <p>I developed a small, interactive website that lets users play a virtual drum kit using their keyboard. Each key triggers a different percussion sound, creating an engaging and intuitive musical experience. The project features a clean interface, smooth audio response, and a responsive layout that makes it accessible and fun on any device.  </p>
+                </div>
+                    <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/MattB-Ache/PersonalProject-DrumKit'">
+                        Github
+                    </button>
+                    <button class="btn btn-color-2 project-btn" onclick="location.href='https://mattb-ache.github.io/PersonalProject-DrumKit/'">
+                        Live Demo
+                    </button>
+            </div>
+             
+         </div>
+         </div>
+   
+          <section id="projects">
+        <p class="section__text__p1">let me show you some </p>
+        <h1 class="title">Prototypes</h1>
+<div class="proto-container">
+    <img src="./Assets/prototype1.jpg" alt="proto1" class="proto1">
+        
+        
+</div>
+        
+                
+     
+    </section>
+
+
+    </section>
+    <section id="contact">
+        <p class="section__text__p1"></p>
+        <h1>Contact Me</h1>
+        <div class="contact-info-upper-container">
+            <div class="contact-info-container">
+                <img src="./Assets/email.png" alt="mail icon" class="icon contact-icon"/>
+                <p class="email"><a href="mailto:matteo.baccaro@hotmail.it">matteo.baccaro@hotmail.it</a></p>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
